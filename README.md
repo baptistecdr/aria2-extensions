@@ -62,12 +62,12 @@ This repository gathers the extension's sources and its store assets.
 | Path | Contents |
 |---|---|
 | [`aria2-integration`](https://github.com/baptistecdr/aria2-integration) | The web extension for Firefox, Chrome and Edge (submodule) |
-| [`aria2-integration-safari`](https://github.com/baptistecdr/aria2-integration-safari) | The Safari app and extensions for iPhone, iPad and Mac (submodule) |
+| [`aria2-integration-safari`](https://github.com/baptistecdr/aria2-integration-safari) | The Safari app and extensions for iPhone, iPad and Mac (submodule), with the App Store texts and screenshots in `AppStore` |
 | `icons` | The app icon (`AppIcon.icon`), the browser and toolbar icons as SVG, and their PNG exports |
-| `images/Apple` | App Store screenshots (iPhone 6.3", iPhone Duo, iPad 13", Mac) and product page images |
+| `images/Apple/Product-Page` | App Store product page images |
 | `images/Firefox/AMO` | Firefox Add-ons screenshots |
 | `images/Chrome/CWS` | Chrome Web Store screenshots and promo tiles |
 | `images/Edge/Store` | Edge Add-ons screenshots, logo and promo tiles |
-| `metadata` | Store descriptions, summaries, screenshot captions and review notes, per store and language |
+| `metadata` | Firefox, Chrome and Edge descriptions, summaries, screenshot captions and review notes, per store and language |
 
 Store images and texts come in English (`en`, `en-US`) and French (`fr`, `fr-FR`).
